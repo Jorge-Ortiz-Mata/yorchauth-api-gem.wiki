@@ -124,7 +124,7 @@ Possible errors: `status 422`
 }
 ```
 
-## Update and Show.
+## Show - Get User.
 
 In order to get or update the user record, the id must be the same as the user from the `auth_token`:
 
@@ -162,7 +162,49 @@ Possible errors: `status 422`
 }
 ```
 
+## Update.
 
+Description.
+
+```
+URL: 
+METHOD: 
+```
+
+Headers:
+```json
+"Authorization": "eyWNF124FakeUserToken23490"
+"Content-type": "application/json"
+```
+
+Body:
+```json
+{
+    "user": {
+        "email": "jorge123@email.com"
+    }
+}
+```
+
+Response: `status 200`
+```json
+{
+    "id": 6,
+    "email": "jorge123@email.com"
+}
+```
+
+Possible errors: `status 422`
+
+```json
+{
+    "errors": {
+        "expiration_date": [                             // Emails should include @
+            "should be a valid email"
+        ]
+    }
+}
+```
 
 
 
