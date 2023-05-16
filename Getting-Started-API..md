@@ -27,14 +27,20 @@ Response: `status 200`
 }
 ```
 
-Possible errors:
+Possible errors: `status 422`
 
-- Email registered.
 ```
 {
     "errors": {
+        "password_confirmation": [
+            "doesn't match Password",
+            "is too short (minimum is 6 characters)"
+        ],
         "email": [
             "has already been taken"
+        ],
+        "password": [
+            "is too short (minimum is 6 characters)"
         ]
     }
 }
