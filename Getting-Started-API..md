@@ -8,14 +8,13 @@ In the sections below you will find the API endpoints to register and authentica
 
 This endpoint describes the user registration.
 
-
 ```
 URL: http://127.0.0.1:3000/yorchauthapi/api/users
 METHOD: POST
 ```
 
 Body:
-```
+```json
 {
     "user": {
         "email": "zaira@email.com",
