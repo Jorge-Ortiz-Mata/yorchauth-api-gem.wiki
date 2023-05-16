@@ -210,7 +210,7 @@ Possible errors: `status 422`
 
 ## Delete.
 
-Description.
+This endpoint allows users to delete their user accounts.
 
 ```
 URL: http://127.0.0.1:3000/yorchauthapi/api/users/:id
