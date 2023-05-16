@@ -20,10 +20,22 @@ Body:
 }
 ```
 
-Response:
-
+Response: `status 200`
 ```json
 {
     "auth_token": "eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6ImpvcmdlMTBAZW1haWwuY29tIiwiYXV0aF90b2tlbiI6Ik1ITHJTVXROc2dDNW5RZERmYTdGbk1GZ1VxVGdBOVM0Wno1bjI1SG1va3ZSNzNGd2s4In0.e8LocPzXp9qCfQp5AIw-MVuQobUnJ9Uf2dL-nD9qmd4"
+}
+```
+
+Possible errors:
+
+- Email registered.
+```
+{
+    "errors": {
+        "email": [
+            "has already been taken"
+        ]
+    }
 }
 ```
