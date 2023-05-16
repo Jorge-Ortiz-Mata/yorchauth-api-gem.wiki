@@ -130,6 +130,10 @@ Headers:
 
 Response: `status 200`
 ```json
+{
+    "id": 6,
+    "email": "jorge1@email.com"
+}
 ```
 
 Possible errors: `status 422`
