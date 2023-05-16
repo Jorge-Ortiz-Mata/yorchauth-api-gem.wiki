@@ -41,13 +41,13 @@ Possible errors: `status 422`
             "doesn't match Password",
             "is too short (minimum is 6 characters)"
         ],
-        "email": [                                       // Emails can not be repeated - uniqueness validation
+        "email": [                             // Emails can not be repeated - uniqueness validation
             "has already been taken"
         ],
         "password": [
             "is too short (minimum is 6 characters)"
         ],
-        "expiration_date": [                             // Emails should include @
+        "expiration_date": [                   // Emails should include @
             "should be a valid email"
         ]
     }
@@ -79,7 +79,7 @@ Possible errors: `status 422`
 
 ```json
 {
-    "errors": [                             // Authentication token invalid.
+    "errors": [                   // Authentication token invalid.
         "Authentication token was not found"
     ]
 }
@@ -150,13 +150,13 @@ Possible errors: `status 422`
 
 ```json
 {
-    "errors": [                             // The id is different from the user id specified within the auth token.
+    "errors": [                   // The id is different from the user id specified within the auth token.
         "You are not allowed to perform this action"
     ]
 }
 
 {
-    "errors": [                             // This occurs when the user is authenticated but uses an old authentication token. 
+    "errors": [                   // This occurs when the user is authenticated but uses an old authentication token. 
         "Your JWT is invalid. Please, close the session and request a new token"
     ]
 }
@@ -165,6 +165,8 @@ Possible errors: `status 422`
 ## Update.
 
 Description.
+
+This endpoint allows users to update their accounts.
 
 ```
 URL: http://127.0.0.1:3000/yorchauthapi/api/users/6
@@ -199,47 +201,46 @@ Possible errors: `status 422`
 ```json
 {
     "errors": {
-        "expiration_date": [                             // Emails should include @
+        "expiration_date": [                   // Emails should include @
             "should be a valid email"
         ]
     }
 }
 ```
 
-
-
-
-
-
-
-
-
-
-
-
-
-## Title.
+## Delete.
 
 Description.
 
 ```
-URL: 
-METHOD: 
+URL: http://127.0.0.1:3000/yorchauthapi/api/users/6
+METHOD: DELETE
 ```
 
 Headers:
-```json
 ```
-
-Body:
-```json
+"Authorization": "eyWNF124FakeUserToken23490"
 ```
 
 Response: `status 200`
 ```json
+{
+    "response": [
+        "Email has been deleted succesfully"
+    ]
+}
 ```
 
 Possible errors: `status 422`
 
 ```json
+{
+    "errors": [                   // With no JWT specified
+        "JWT was not provided"
+    ],
+
+    "errors": [                   // Trying to delete a different user
+        "You are not allowed to perform this action"
+    ]
+}
 ```
