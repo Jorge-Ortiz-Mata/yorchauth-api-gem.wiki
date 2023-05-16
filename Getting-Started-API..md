@@ -167,8 +167,8 @@ Possible errors: `status 422`
 Description.
 
 ```
-URL: 
-METHOD: 
+URL: http://127.0.0.1:3000/yorchauthapi/api/users/6
+METHOD: PATCH
 ```
 
 Headers:
