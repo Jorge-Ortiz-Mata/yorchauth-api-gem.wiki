@@ -140,6 +140,12 @@ Possible errors: `status 422`
         "You are not allowed to perform this action"
     ]
 }
+
+{
+    "errors": [                             // This occurs when the user is authenticated but uses an old authentication token. 
+        "Your JWT is invalid. Please, close the session and request a new token"
+    ]
+}
 ```
 
 
