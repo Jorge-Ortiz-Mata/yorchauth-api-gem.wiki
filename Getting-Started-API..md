@@ -13,9 +13,17 @@ Body:
 ```json
 {
     "user": {
-        "email": "zaira@email.com",
+        "email": "jorge@email.com",
         "password": "mypassword1231",
         "password_confirmation": "mypassword1231"
     }
+}
+```
+
+Response:
+
+```json
+{
+    "auth_token": "eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6ImpvcmdlMTBAZW1haWwuY29tIiwiYXV0aF90b2tlbiI6Ik1ITHJTVXROc2dDNW5RZERmYTdGbk1GZ1VxVGdBOVM0Wno1bjI1SG1va3ZSNzNGd2s4In0.e8LocPzXp9qCfQp5AIw-MVuQobUnJ9Uf2dL-nD9qmd4"
 }
 ```
