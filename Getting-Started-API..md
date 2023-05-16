@@ -36,13 +36,13 @@ Possible errors: `status 422`
             "doesn't match Password",
             "is too short (minimum is 6 characters)"
         ],
-        "email": [ // Emails can not be repeated - uniqueness validation
+        "email": [                                                  // Emails can not be repeated - uniqueness validation
             "has already been taken"
         ],
         "password": [
             "is too short (minimum is 6 characters)"
         ],
-        "expiration_date": [ // Emails should include @
+        "expiration_date": [                                        // Emails should include @
             "should be a valid email"
         ]
     }
