@@ -9,6 +9,11 @@ URL: http://127.0.0.1:3000/yorchauthapi/api/users
 METHOD: POST
 ```
 
+Headers:
+```
+"Content-type": "application/json"
+```
+
 Body:
 ```json
 {
@@ -59,7 +64,7 @@ METHOD: DELETE
 ```
 
 Headers:
-```json
+```
 "Authorization": "eyWNF124FakeUserToken23490"
 ```
 
@@ -87,6 +92,11 @@ This endpoint authenticates users. Once you get the token, the previous one will
 ```
 URL: http://127.0.0.1:3000/yorchauthapi/api/login
 METHOD: POST
+```
+
+Headers:
+```
+"Content-type": "application/json"
 ```
 
 Body:
