@@ -54,25 +54,30 @@ Possible errors: `status 422`
 This endpoint destroys the user authentication token from the database.
 
 ```
-URL: 
-METHOD: 
+URL: http://127.0.0.1:3000/yorchauthapi/api/logout
+METHOD: DELETE
 ```
 
 Headers:
 ```json
-```
-
-Body:
-```json
+"Authorization": "eyWNF124FakeUserToken23490"
 ```
 
 Response: `status 200`
 ```json
+{
+    "response": "Authentication token was successfully deleted"
+}
 ```
 
 Possible errors: `status 422`
 
 ```json
+{
+    "errors": [                             // Authentication token invalid.
+        "Authentication token was not found"
+    ]
+}
 ```
 
 
