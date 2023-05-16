@@ -82,7 +82,7 @@ Possible errors: `status 422`
 
 ## Login.
 
-This endpoint authenticates users.
+This endpoint authenticates users. Once you get the token, the previous one will be deleted if exists.
 
 ```
 URL: http://127.0.0.1:3000/yorchauthapi/api/login
@@ -110,6 +110,34 @@ Possible errors: `status 422`
 {
     "errors": [
         "Email or password is incorrect"
+    ]
+}
+```
+
+## Update and Show.
+
+In order to get or update the user record, the id must be the same as the user from the `auth_token`:
+
+```
+URL: http://127.0.0.1:3000/yorchauthapi/api/users/:id
+METHOD: GET
+```
+
+Headers:
+```json
+"Authorization": "eyWNF124FakeUserToken23490"
+```
+
+Response: `status 200`
+```json
+```
+
+Possible errors: `status 422`
+
+```json
+{
+    "errors": [                             // The id is different from the user id specified within the auth token.
+        "You are not allowed to perform this action"
     ]
 }
 ```
