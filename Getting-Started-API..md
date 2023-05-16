@@ -29,7 +29,7 @@ Response: `status 200`
 
 Possible errors: `status 422`
 
-```
+```json
 {
     "errors": {
         "password_confirmation": [
@@ -47,4 +47,67 @@ Possible errors: `status 422`
         ]
     }
 }
+```
+
+## Log out.
+
+This endpoint destroys the user authentication token from the database.
+
+```
+URL: 
+METHOD: 
+```
+
+Headers:
+```json
+```
+
+Body:
+```json
+```
+
+Response: `status 200`
+```json
+```
+
+Possible errors: `status 422`
+
+```json
+```
+
+
+
+
+
+
+
+
+
+
+
+
+## Title.
+
+Description.
+
+```
+URL: 
+METHOD: 
+```
+
+Headers:
+```json
+```
+
+Body:
+```json
+```
+
+Response: `status 200`
+```json
+```
+
+Possible errors: `status 422`
+
+```json
 ```
