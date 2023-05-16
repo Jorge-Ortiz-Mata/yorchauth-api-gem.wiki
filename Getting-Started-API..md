@@ -80,6 +80,43 @@ Possible errors: `status 422`
 }
 ```
 
+## Login.
+
+This endpoint authenticates users.
+
+```
+URL: http://127.0.0.1:3000/yorchauthapi/api/login
+METHOD: POST
+```
+
+Body:
+```json
+{
+    "email": "jorge1@email.com",
+    "password": "1234password",
+}
+```
+
+Response: `status 200`
+```json
+{
+    "auth_token": "eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6ImpvcmdlMUBlbWFpbC5jb20iLCJhdXRoX3Rva2VuIjoiRmNrWERudWtuM2htSERGQjN3TmIyOVl0akhuYmJEU0JoZnVKVE1yU3dRQlpoMzYzQ3MifQ.kdVb0DwUJBLPB8iCcmB1Vn_whbKuKAYFz_MxvbQPhhQ"
+}
+```
+
+Possible errors: `status 422`
+
+```json
+{
+    "errors": [
+        "Email or password is incorrect"
+    ]
+}
+```
+
+
+
+
 
 
 
