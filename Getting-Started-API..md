@@ -213,7 +213,7 @@ Possible errors: `status 422`
 Description.
 
 ```
-URL: http://127.0.0.1:3000/yorchauthapi/api/users/6
+URL: http://127.0.0.1:3000/yorchauthapi/api/users/:id
 METHOD: DELETE
 ```
 
