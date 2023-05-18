@@ -5,7 +5,7 @@ Before getting started, I suggest reading the below workflow which explains the 
 This endpoint describes the user registration.
 
 ```
-URL: http://127.0.0.1:3000/yorchauthapi/api/users
+URL: http://127.0.0.1:3000/api/users
 METHOD: POST
 ```
 
@@ -59,7 +59,7 @@ Possible errors: `status 422`
 This endpoint destroys the user authentication token from the database.
 
 ```
-URL: http://127.0.0.1:3000/yorchauthapi/api/logout
+URL: http://127.0.0.1:3000/api/logout
 METHOD: DELETE
 ```
 
@@ -90,7 +90,7 @@ Possible errors: `status 422`
 This endpoint authenticates users. Once you get the token, the previous one will be deleted if exists.
 
 ```
-URL: http://127.0.0.1:3000/yorchauthapi/api/login
+URL: http://127.0.0.1:3000/api/login
 METHOD: POST
 ```
 
@@ -129,7 +129,7 @@ Possible errors: `status 422`
 In order to get or update the user record, the id must be the same as the user from the `auth_token`:
 
 ```
-URL: http://127.0.0.1:3000/yorchauthapi/api/users/:id
+URL: http://127.0.0.1:3000/api/users/:id
 METHOD: GET
 ```
 
@@ -169,7 +169,7 @@ Description.
 This endpoint allows users to update their accounts.
 
 ```
-URL: http://127.0.0.1:3000/yorchauthapi/api/users/6
+URL: http://127.0.0.1:3000/api/users/6
 METHOD: PATCH
 ```
 
@@ -213,7 +213,7 @@ Possible errors: `status 422`
 This endpoint allows users to delete their user accounts.
 
 ```
-URL: http://127.0.0.1:3000/yorchauthapi/api/users/:id
+URL: http://127.0.0.1:3000/api/users/:id
 METHOD: DELETE
 ```
 
